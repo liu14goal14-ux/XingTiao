@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Pill capsule track -->
+    <path
+        android:fillColor="#42FFFFFF"
+        android:pathData="M44,40 L64,40 A14,14 0 0,1 64,68 L44,68 A14,14 0 0,1 44,40 Z"
+        android:strokeColor="#78FFFFFF"
+        android:strokeWidth="1.2" />
+    <!-- Subtle left sparkle -->
+    <path
+        android:fillColor="#B8FFFFFF"
+        android:pathData="M42,49.8 C42.4,52.5 43.5,53.6 46.2,54 C43.5,54.4 42.4,55.5 42,58.2 C41.6,55.5 40.5,54.4 37.8,54 C40.5,53.6 41.6,52.5 42,49.8 Z" />
+    <!-- White thumb with star cutout via evenOdd fillType -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M53.6,54 A10.4,10.4 0 1,0 74.4,54 A10.4,10.4 0 1,0 53.6,54 Z M64,47.8 C64.6,52.0 66.0,53.4 70.2,54 C66.0,54.6 64.6,56.0 64,60.2 C63.4,56.0 62.0,54.6 57.8,54 C62.0,53.4 63.4,52.0 64,47.8 Z" />
+</vector>

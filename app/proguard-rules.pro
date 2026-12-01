@@ -1,0 +1,4 @@
+-keep class io.github.oneuicontrol.app.IShellService** { *; }
+-keep class io.github.oneuicontrol.app.shizuku.PrivilegedShellService { *; }
+-keep class rikka.shizuku.** { *; }
+-dontwarn rikka.shizuku.**
