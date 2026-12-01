@@ -3,6 +3,13 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/One%20UI-7.0%20%E5%8F%8A%E4%BB%A5%E4%B8%8A%20%E5%9B%BD%E8%A1%8C-2760DC?style=flat-square" alt="One UI 7.0 及以上 国行" />
+  <img src="https://img.shields.io/badge/%E6%9D%83%E9%99%90-%E5%85%8D%20Root%20%C2%B7%20Shizuku-32A155?style=flat-square" alt="免 Root · Shizuku" />
+  <img src="https://img.shields.io/badge/%E8%81%94%E7%BD%91-%E9%9B%B6%E8%81%94%E7%BD%91%E6%9D%83%E9%99%90-3883D1?style=flat-square" alt="零联网权限" />
+  <img src="https://img.shields.io/badge/%E7%8A%B6%E6%80%81-%E5%BC%80%E6%BA%90%E6%95%B4%E7%90%86%E4%B8%AD-EBA42C?style=flat-square" alt="开源整理中" />
+</p>
+
+<p align="center">
   <a href="#界面预览">界面预览</a> &nbsp;·&nbsp;
   <a href="#核心能力">核心能力</a> &nbsp;·&nbsp;
   <a href="#四条底线">四条底线</a> &nbsp;·&nbsp;
